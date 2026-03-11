@@ -2,7 +2,6 @@
 
 AI destekli haber portalı. React + FastAPI ile geliştirilmiştir. Haberler CollectAPI üzerinden alınır, özetler Google Gemini AI ile otomatik oluşturulur.
 
-![Ana Sayfa](assets/preview-home.png)
 
 ## ✨ Özellikler
 
